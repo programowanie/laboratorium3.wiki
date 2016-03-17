@@ -1,4 +1,4 @@
-#Konfiguracja git-a
+#Konfiguracja Gita
 
 Określamy naszą tożsamość w globalnej konfiguracji.
 
