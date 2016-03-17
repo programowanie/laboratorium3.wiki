@@ -1,0 +1,32 @@
+#Konfiguracja git-a
+
+Określamy naszą tożsamość w globalnej konfiguracji.
+
+	git config --global user.name "[login]"
+	git config --global user.email "[email]"
+
+Generujemy parę kluczy RSA, upewniamy się, że agent `ssh` jest aktywny i dodajemy do niego klucz prywatny.
+
+	ssh-keygen -t rsa -b 4096 -C "[email]"
+	eval "$(ssh-agent -s)"
+	ssh-add ~/.ssh/id_rsa
+
+Później wyświetlamy zawartość klucza publicznego.
+
+	cat ~/.ssh/id_rsa.pub
+
+Kopiujemy go do schowka. Logujemy się na GitHuba i wchodzimy w **Settings -> SSH keys -> New SSH Key**. Wklejamy klucz publiczny i nadajemy mu jakąś nazwę.
+
+#Rozpoczęcie pracy
+
+Fork.
+
+Clone.
+
+#Oddawanie rozwiązania
+
+	git add .
+	git commit -m "Rozwiązanie"
+	git push
+
+Na koniec, na stronie wchodzimy na naszego forka repozytorium i klikamy **new pull request**. W tytule wpisujemy numer indeksu.
