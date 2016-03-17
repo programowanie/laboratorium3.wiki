@@ -25,9 +25,11 @@ Wchodzimy na [stronę repozytorium](https://github.com/programowanie/lab2) i kli
 
 Uruchamiamy terminal i upewniając się, że jesteśmy w katalogu `development`, wprowadzamy komendę.
 
-	git clone [adres repozytorium]
+	git clone [adres naszego forka repozytorium]
 
 **Uwaga. Adres strony repozytorium to nie to samo, co adres repozytorium.**
+
+**Uwaga. Używamy adresu naszego forka repozytorium, a nie jego oryginału.**
 
 ![](http://156.17.43.89/repoaddr.png)
 
