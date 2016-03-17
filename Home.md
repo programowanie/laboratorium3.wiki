@@ -21,9 +21,13 @@ Kopiujemy go do schowka. Logujemy się na GitHuba i wchodzimy w **Settings -> SS
 
 #Rozpoczęcie pracy
 
-Fork.
+Wchodzimy na [stronę repozytorium](https://github.com/programowanie/lab2) i klikamy w **Fork**. Dzięki temu, do naszego profilu zostanie dodana kopia repozytorium z zadaniem.
 
-Clone.
+Uruchamiamy terminal i upewniając się, że jesteśmy w katalogu `development`, wprowadzamy komendę.
+
+	git clone [adres repozytorium]
+
+**Uwaga. Adres strony repozytorium to nie to samo, co adres repozytorium.**
 
 #Oddawanie rozwiązania
 
