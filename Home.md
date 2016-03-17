@@ -29,6 +29,8 @@ Uruchamiamy terminal i upewniając się, że jesteśmy w katalogu `development`,
 
 **Uwaga. Adres strony repozytorium to nie to samo, co adres repozytorium.**
 
+![](http://156.17.43.89/repoaddr.png)
+
 #Oddawanie rozwiązania
 
 	git add .
