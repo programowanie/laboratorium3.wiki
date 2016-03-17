@@ -17,6 +17,8 @@ Później wyświetlamy zawartość klucza publicznego.
 
 Kopiujemy go do schowka. Logujemy się na GitHuba i wchodzimy w **Settings -> SSH keys -> New SSH Key**. Wklejamy klucz publiczny i nadajemy mu jakąś nazwę.
 
+**Po wygenerowaniu pary kluczy, proszę skopiować je w jakieś bezpieczne miejsce, żeby móc skorzystać z niej na następnych zajęciach. Wystarczy nawet prozaiczne wysłanie jej sobie na skrzynkę pocztową, albo skopiowanie na pendrive.**
+
 #Rozpoczęcie pracy
 
 Fork.
